@@ -5,3 +5,5 @@ node_modules/
 dist/
 expense-classifier-backend/corrections.csv
 expense-classifier-backend/*.csv
+instance/
+check_users.py
